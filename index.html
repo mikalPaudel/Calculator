@@ -9,30 +9,31 @@
 <body>
     <div class="container">
         <div class="display">
-            <input type="text" id="result" disabled>
+            <input type="text" id="result" name="display" readonly>
         </div>
         <div class="btn">
-            <button class="danger" data-operator="clear">C</button>
-            <button class="util" data-key="backspace">←</button>
-            <button class="util">(</button>
-            <button class="util">)</button>
-            <button class="btn-operator" data-key="/">÷</button>
-            <button data-key="7">7</button>
+            <button class="btn-operator" id="clear">C</button>
+            <button class="btn-operator" id="backspace">←</button>
+            <button>(</button>
+            <button>)</button>
+            <button class="btn-op" data-key="/">÷</button>
+            <button >7</button>
             <button data-key="8">8</button>
             <button data-key="9">9</button>
-            <button class="btn-operator" data-key="*">×</button>
+            <button class="btn-op" data-key="*">×</button>
             <button data-key="4">4</button>
             <button data-key="5">5</button>
             <button data-key="6">6</button>
-            <button class="btn-operator" data-key="+">+</button>  
+            <button class="btn-op" data-key="+">+</button>  
             <button data-key="1">1</button>
             <button data-key="2">2</button>
             <button data-key="3">3</button>
-            <button class="btn-operator" data-key="-">−</button>
+            <button class="btn-op" data-key="-">−</button>
             <button data-key=".">.</button>
             <button data-key="0">0</button>
             <button class="btn-operator" data-key="equals">=</button>    
         </div>
     </div>
+    <script src="script.js"></script>
 </body>
 </html>
