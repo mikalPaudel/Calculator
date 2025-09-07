@@ -19,8 +19,13 @@ document.querySelector('#backspace').addEventListener('click', () => {
 
 document.querySelector('.btn-operator[data-key="equals"]').addEventListener('click', () => {    
     try {   
-        display.value = eval(display.value);
+        const expr = display.value
+        .replace(/×/g, '*')
+        .replace(/÷/g, '/')
+        .replace(/−/g, '-');
+        display.value = eval(expr);
     } catch {
         display.value = 'Error';
     }
 });
+
